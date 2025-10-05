@@ -1,0 +1,35 @@
+# Dependências do Node.js
+# Esta pasta contém todos os pacotes instalados e não deve ser enviada.
+/node_modules
+
+# Código JavaScript compilado
+# A pasta 'dist' é gerada a partir do seu código TypeScript na pasta 'src'.
+/dist
+
+# Arquivos de log e de depuração
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Arquivos gerados pela aplicação
+# A pasta 'data' armazena os arquivos .json com os funcionários e aeronaves.
+# É uma boa prática ignorar dados gerados.
+/data
+
+# Relatórios gerados pela aplicação.
+# Ignora qualquer arquivo que comece com "relatorio-" e termine com ".txt".
+relatorio-*.txt
+
+# Arquivos de configuração de IDEs e editores
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
